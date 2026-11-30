@@ -23,7 +23,7 @@ The goal: Make it visible, prioritize it, and schedule it when capacity allows.
 
 ### 3. Good to Have: Desirable, but Low Priority
 
-These are improvements whose value is currently uncertain, whose impact is limited, or whose implementation cost is too high relative to their benefit.
+These are improvements whose value is currently **uncertain**, whose impact is limited, or whose implementation cost is too high relative to their benefit.
 
 For example, an error case that has never occurred in production and has a low business impact may not justify immediate implementation.
 
