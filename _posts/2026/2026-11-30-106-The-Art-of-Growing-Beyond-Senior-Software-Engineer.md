@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "105. Not All Work Deserves Priority"
-date: 2026-09-18 08:02:00 +0000
+title: "106. The Art of Growing Beyond Senior Software Engineer"
+date: 2026-11-30 08:02:00 +0000
 category: opinion 
 ---
 **AI Assisted**
